@@ -1,0 +1,20 @@
+{
+  "name": "nexoria",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nexoria - Pet Adoption, Rescue, Store & Digital Collar QR Platform",
+  "scripts": {
+    "start": "node backend/server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "express-session": "^1.18.2",
+    "mongoose": "^9.13.2",
+    "multer": "^2.0.2",
+    "nodemailer": "^10.6.4",
+    "qrcode": "^1.5.4"
+  }
+}
